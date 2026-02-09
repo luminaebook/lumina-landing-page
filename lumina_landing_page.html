@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina: Edição de Ouro - Desvende os Segredos das Escrituras: Sua Jornada Bíblica Começa Agora!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            color: #2c2c2c;
+            line-height: 1.6;
+            background-color: #faf8f3;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #ffd700;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .nav-button {
+            background-color: #ffd700;
+            color: #8b4513;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-button:hover {
+            background-color: #ffed4e;
+            transform: scale(1.05);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: linear-gradient(135deg, #8b4513 0%, #d2b48c 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            font-weight: bold;
+        }
+
+        .hero p {
+            font-size: 22px;
+            margin-bottom: 30px;
+            font-style: italic;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-cta {
+            background-color: #ffd700;
+            color: #8b4513;
+            padding: 18px 50px;
+            font-size: 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .hero-cta:hover {
+            background-color: #ffed4e;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* MOCKUP SECTION */
+        .mockup-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+            display: flex;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .mockup-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .mockup-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .mockup-text {
+            flex: 1;
+        }
+
+        .mockup-text h2 {
+            font-size: 36px;
+            color: #8b4513;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #ffd700;
+            padding-bottom: 15px;
+        }
+
+        .mockup-text p {
+            font-size: 18px;
+            margin-bottom: 15px;
+            color: #5a2d00;
+            line-height: 1.8;
+        }
+
+        /* BENEFITS SECTION */
+        .benefits {
+            background-color: #fffaf0;
+            padding: 80px 20px;
+            margin: 60px 0;
+        }
+
+        .benefits-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 40px;
+            color: #8b4513;
+            margin-bottom: 60px;
+            border-bottom: 3px solid #ffd700;
+            padding-bottom: 20px;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #ffd700;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .benefit-card h3 {
+            color: #8b4513;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .benefit-card p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* CONTENT SECTION */
+        .content-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .content-section h2 {
+            text-align: center;
+            font-size: 40px;
+            color: #8b4513;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #ffd700;
+            padding-bottom: 20px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .content-card {
+            background-color: #fffaf0;
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid #d2b48c;
+            text-align: center;
+        }
+
+        .content-card h3 {
+            color: #8b4513;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .content-card p {
+            color: #5a2d00;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        /* BONUS SECTION */
+        .bonus-section {
+            background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+            color: white;
+            padding: 60px 20px;
+            margin: 60px 0;
+        }
+
+        .bonus-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .bonus-container h2 {
+            font-size: 40px;
+            margin-bottom: 40px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+
+        .bonus-list {
+            text-align: left;
+            display: inline-block;
+            margin-bottom: 40px;
+        }
+
+        .bonus-item {
+            font-size: 18px;
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .bonus-item:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #ffd700;
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        /* TESTIMONIALS SECTION */
+        .testimonials {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .testimonials h2 {
+            text-align: center;
+            font-size: 40px;
+            color: #8b4513;
+            margin-bottom: 50px;
+            border-bottom: 3px solid #ffd700;
+            padding-bottom: 20px;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: #fffaf0;
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #ffd700;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            color: #5a2d00;
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: #8b4513;
+        }
+
+        /* PRICING SECTION */
+        .pricing {
+            background-color: #fffaf0;
+            padding: 80px 20px;
+            margin: 60px 0;
+        }
+
+        .pricing-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .pricing-container h2 {
+            font-size: 40px;
+            color: #8b4513;
+            margin-bottom: 40px;
+        }
+
+        .price-box {
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+            border: 3px solid #ffd700;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .price-tag {
+            font-size: 48px;
+            color: #ffd700;
+            font-weight: bold;
+            margin: 20px 0;
+        }
+
+        .price-description {
+            font-size: 18px;
+            color: #5a2d00;
+            margin-bottom: 30px;
+        }
+
+        .buy-button {
+            background-color: #ffd700;
+            color: #8b4513;
+            padding: 18px 60px;
+            font-size: 22px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .buy-button:hover {
+            background-color: #ffed4e;
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #4a2c00;
+            color: #d2b48c;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .mockup-section {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .benefits h2,
+            .content-section h2,
+            .testimonials h2 {
+                font-size: 32px;
+            }
+
+            .mockup-text h2 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="header-container">
+            <div class="logo">✨ LUMINA</div>
+            <button class="nav-button">Garanta Seu Acesso</button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Desvende os Segredos das Escrituras: Sua Jornada Bíblica Começa Agora!</h1>
+            <p>O Guia Definitivo para Compreender a Bíblia com Clareza, Profundidade e Beleza Visual.</p>
+            <button class="hero-cta">Sim! Quero Meu Lumina: Edição de Ouro Agora! 📖</button>
+        </div>
+    </section>
+
+    <!-- MOCKUP SECTION -->
+    <section class="mockup-section">
+        <div class="mockup-image">
+            <img src="mockup_bundle_lumina.jpg" alt="Lumina: Edição de Ouro">
+        </div>
+        <div class="mockup-text">
+            <h2>Lumina: Edição de Ouro</h2>
+            <p>Você já se sentiu sobrecarregado ou confuso ao tentar mergulhar nas Escrituras? A Bíblia é um tesouro, mas sua vastidão e complexidade histórica podem afastar até os mais dedicados. Se você busca clareza, profundidade e uma conexão mais íntima com a Palavra de Deus, o Lumina é para você.</p>
+            <p>O <strong>Lumina: Edição de Ouro</strong> é o seu passaporte para uma compreensão bíblica transformadora. Desenvolvido para desmistificar as Escrituras, ele conecta os eventos, personagens e ensinamentos de forma lógica e inspiradora, revelando a beleza e a relevância da Palavra de Deus para sua vida hoje.</p>
+            <p>Com uma abordagem única que integra arqueologia, história da tradução, mapas detalhados e um design editorial de tirar o fôlego, o Lumina não é apenas um livro, é uma experiência. Tenha em suas mãos um verdadeiro tesouro de conhecimento e fé que você desejará revisitar sempre.</p>
+        </div>
+    </section>
+
+    <!-- BENEFITS SECTION -->
+    <section class="benefits">
+        <div class="benefits-container">
+            <h2>Por Que o Lumina: Edição de Ouro é Essencial Para Você?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <h3>📚 Conteúdo Denso</h3>
+                    <p>Mais de 60 páginas de conteúdo exclusivo e aprofundado, com análises teológicas, contextos históricos e curiosidades arqueológicas que enriquecem sua compreensão como nunca antes.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🗺️ Mapas Exclusivos</h3>
+                    <p>Viaje no tempo e no espaço! Explore a Terra Santa com mapas artísticos detalhados, incluindo a jornada completa de Jesus e os locais cruciais que moldaram a história bíblica.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🎨 Design Premium</h3>
+                    <p>Prepare-se para uma experiência visual sem igual. Um layout editorial de luxo, com cores temáticas, bordas clássicas e imagens épicas geradas por IA que tornam a leitura não apenas informativa, mas visualmente deslumbrante.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>🔍 Arqueologia Bíblica</h3>
+                    <p>Sua fé será fortalecida! Descubra como as mais recentes descobertas arqueológicas comprovam a veracidade dos relatos bíblicos, revelando conexões fascinantes entre história, ciência e fé.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>👨‍👩‍👧‍👦 Aplicação Prática</h3>
+                    <p>Transforme sua vida! Nossas seções "Bíblia no Dia a Dia" conectam os ensinamentos milenares com os desafios modernos de liderança, ansiedade, justiça social e relacionamentos, oferecendo sabedoria prática.</p>
+                </div>
+                <div class="benefit-card">
+                    <h3>⏱️ Leitura Rápida</h3>
+                    <p>Otimize seu tempo! Estruturado para uma leitura imersiva em cerca de 30 dias, é perfeito para quem busca profundidade real sem abrir mão da praticidade e da clareza.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENT SECTION -->
+    <section class="content-section">
+        <h2>Um Conteúdo Incomparável Espera Por Você</h2>
+        <div class="content-grid">
+            <div class="content-card">
+                <h3>📖 Antigo Testamento</h3>
+                <p>Do Gênesis ao Silêncio Intertestamentário, desvende as raízes da fé, os personagens épicos e as promessas que moldaram a história da humanidade e a revelação divina.</p>
+            </div>
+            <div class="content-card">
+                <h3>✨ Novo Testamento</h3>
+                <p>A vida revolucionária de Jesus, a expansão da Igreja nos Evangelhos e Atos, a profundidade doutrinária das Epístolas e a esperança gloriosa do Apocalipse. Uma jornada completa pela Nova Aliança.</p>
+            </div>
+            <div class="content-card">
+                <h3>🌍 Genealogia de Jesus</h3>
+                <p>Desvende a linhagem real! Uma árvore genealógica épica e visualmente deslumbrante conectando Abraão e Davi ao Messias, mostrando o cumprimento das promessas divinas de forma clara e impactante.</p>
+            </div>
+            <div class="content-card">
+                <h3>🏛️ Contexto Histórico</h3>
+                <p>Contexto é tudo! Mergulhe nos impérios bíblicos, na rica cultura judaica, e compreenda as medidas e pesos antigos. Tudo para você entender melhor cada narrativa e a profundidade dos textos.</p>
+            </div>
+            <div class="content-card">
+                <h3>🔤 História da Tradução</h3>
+                <p>A fascinante jornada da Palavra! Descubra como a Bíblia chegou até nós, as diferenças entre as versões e por que cada escolha de palavra é crucial para uma interpretação fiel.</p>
+            </div>
+            <div class="content-card">
+                <h3>🎯 Gêneros Literários</h3>
+                <p>Domine a interpretação! Aprenda a abordar Salmos, Parábolas, Profecia e História de forma correta, enriquecendo sua leitura e extraindo o máximo de cada gênero literário.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BONUS SECTION -->
+    <section class="bonus-section">
+        <div class="bonus-container">
+            <h2>🎁 Bônus Exclusivos Inclusos</h2>
+            <div class="bonus-list">
+                <div class="bonus-item">Mapa Artístico da Jornada de Jesus com Locais Históricos</div>
+                <div class="bonus-item">Infográfico da Genealogia do Messias (Abraão até Cristo)</div>
+                <div class="bonus-item">Tabela de Medidas e Pesos Bíblicos vs. Medidas Modernas</div>
+                <div class="bonus-item">Checklist de Progresso para Acompanhar Sua Leitura</div>
+                <div class="bonus-item">Glossário Premium com Termos Teológicos Essenciais</div>
+                <div class="bonus-item">Guia de Aplicação Prática para Cada Seção</div>
+            </div>
+            <button class="hero-cta">Sim! Quero Meus Bônus Exclusivos Agora! 🎁</button>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <h2>O Que Nossos Leitores Satisfeitos Estão Dizendo:</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>"“Finalmente entendi a cronologia bíblica! O Lumina tornou tudo claro e visualmente lindo. É um guia essencial para quem quer ir além do básico e se aprofundar de verdade.”"</p>
+                <div class="testimonial-author">— Maria S., Estudante de Teologia</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"“As imagens e os mapas são incríveis. Sinto que estou viajando pelos caminhos de Jesus. O Lumina realmente transformou a forma como leio e compreendo a Bíblia.”"</p>
+                <div class="testimonial-author">— João P., Líder de Grupo de Estudo</div>
+            </div>
+            <div class="testimonial-card">
+                <p>"“Nunca pensei que arqueologia e Bíblia pudessem estar tão bem conectadas. O Lumina prova que a fé e a história caminham juntas, fortalecendo minha convicção.”"</p>
+                <div class="testimonial-author">— Ana C., Pesquisadora e Devota</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing">
+        <div class="pricing-container">
+            <h2>Invista no Seu Conhecimento Bíblico e Transforme Sua Fé!</h2>
+            <div class="price-box">
+                <h3>Lumina: Edição de Ouro</h3>
+                <div class="price-tag">R$ 97,00</div>
+                <p class="price-description">Acesso vitalício e imediato ao guia completo "Lumina: Edição de Ouro" + todos os bônus exclusivos listados acima.</p>
+                <button class="buy-button">Sim! Quero Acessar o Lumina Agora!</button>
+                <p style="margin-top: 20px; font-size: 14px; color: #999;">Sua satisfação é nossa prioridade. Garantia incondicional de 7 dias. Se por qualquer motivo você não amar o Lumina, devolvemos 100% do seu investimento.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Lumina: Edição de Ouro. Todos os direitos reservados.</p>
+        <p>Desenvolvido com ❤️ para iluminar sua jornada bíblica.</p>
+    </footer>
+</body>
+</html>
